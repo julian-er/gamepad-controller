@@ -26,7 +26,7 @@ inside another project. Version 1.0.2 is the current package release; use a loca
 
 ## Prerequisites
 
-- **Node.js 24.22.3**, pinned in `.node-version`, and **pnpm 12.4.2** (pinned via packageManager; `corepack enable`). CI, release publishing, and GitHub Pages use this patched Node.js 24 runtime.
+- **Node.js 24.24.0**, pinned in `.node-version`, and **pnpm 12.4.2** (pinned via packageManager; `corepack enable`). CI, release publishing, and GitHub Pages use this patched Node.js 24 runtime.
 - The `library (20.x)` job remains for legacy compatibility only. Node.js 20 is not covered by the November 2026 security releases; use the patched Node.js 24 baseline for development and publishing.
 - The development toolchain uses **Vite 6.4.3** and **Vitest 4.1.11**, as configured in package.json.
 - The package ships an **ESM-only** browser bundle and TypeScript declarations. The JavaScript build target follows the installed Vite defaults; the configuration does not declare an ES2017 browser support guarantee.
