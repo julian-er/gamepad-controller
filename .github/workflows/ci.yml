@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v7
         with:
-          node-version: '24.22.3'
+          node-version: '24.24.0'
       - run: node .github/scripts/check-pr-target.test.mjs
       - name: Check PR target
         if: github.base_ref == 'main'
@@ -52,7 +52,7 @@ jobs:
           - node: '20.x'
             runtime: '20.x'
           - node: '24.x'
-            runtime: '24.22.3'
+            runtime: '24.24.0'
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
@@ -76,7 +76,7 @@ jobs:
       - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: '24.22.3'
+          node-version: '24.24.0'
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm --filter gamepad-ui-engine-website run typecheck

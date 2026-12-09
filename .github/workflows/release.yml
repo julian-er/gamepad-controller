@@ -26,6 +26,12 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24.24.0"
+          registry-url: https://registry.npmjs.org
+
       - name: Guard - tag matches package.json version
         env:
           GITHUB_REF_NAME: ${{ github.ref_name }}
@@ -70,12 +76,6 @@ jobs:
 
       - name: Set up pnpm
         uses: pnpm/action-setup@v6
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: "24.22.3"
-          registry-url: https://registry.npmjs.org
 
       - name: Ensure npm >= 11.5.1
         run: |
