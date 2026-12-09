@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Build and release
+
+- Use Node.js 24.24.0 for local development, CI, Pages and future npm releases. The library API is unchanged.
+
 ## 1.0.2 - 2026-11-11
 
 ### Build and release
