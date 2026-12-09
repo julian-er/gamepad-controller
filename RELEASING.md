@@ -195,7 +195,7 @@ In the order they run in `release.yml`:
 - **Compute release metadata** — derives `VERSION` from `package.json`, and sets `dist-tag` to
   `next` (with `prerelease=true`) when the version contains a `-`, otherwise `latest`
   (`prerelease=false`). Informational only; nothing to fail here.
-- **Set up pnpm** / **Set up Node.js** — installs the pinned pnpm and Node.js 24.22.3, with the
+- **Set up pnpm** / **Set up Node.js** — installs the pinned pnpm and Node.js 24.24.0, with the
   npm registry URL configured for the later OIDC publish.
 - **Ensure npm >= 11.5.1** — upgrades the runner's global npm if it's older than 11.5.1
   (trusted publishing requires it). Self-healing; not a failure gate.
